@@ -1,5 +1,5 @@
 outs:
-- md5: f904a106bf3c40d02e23d427a4ea76dd
-  size: 42845
+- md5: cbd275e8f087e4f01c06079ff16c3489
+  size: 43010
   hash: md5
   path: mta_sarima.parquet
